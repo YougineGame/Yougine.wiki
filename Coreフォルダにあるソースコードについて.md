@@ -1,3 +1,30 @@
 # Coreフォルダにあるソースコードについて
 今の所ライブラリのソースコードは主にCoreフォルダー以下のsrc/yougineフォルダにあります。
 
+
+# ファイルの概要
+
+|フォルダ名|フォルダにあるソースコードについて|
+| ------------------- | --- | 
+|BuildScript|ゲームエンジンで作ったゲームをビルドするときに走るコード|
+|Editor|ゲームエンジンのUI周り|
+|Projects|プロジェクトの初期化やパスなどを管理|
+|SceneFiles|シーンファイルの生成と読み込み|
+|component_factory|コンポーネントの生成を管理|
+|components|コンポーネントを実装|
+|managers|マネージャーを実装|
+|utilitys|汎用的に使うクラスを実装|
+
+なお直下に以下のファイルもあり。
+```
+GameObject.cpp
+GameObject.h
+InputManager.cpp
+InputManager.h
+Layer.cpp
+Layer.h
+Scene.cpp
+Scene.h
+SceneExport_tamesiMain.cpp
+SceneLoader_testMain.cpp
+```
