@@ -11,3 +11,11 @@ viewフォルダにAssetViewというアセットの詳細をInspectorに表示�
 optionフォルダに、AssetViewOptionクラスを格納。
 
 
+## ProjectWindowsフォルダについて
+ProjectWindowで使うスクリプトが入ってます。
+
+ProjectWindowはAssetを表示し、管理するウィンドーです。
+
+## ShaderGraphフォルダについて
+ShaderGraphで使うクラスが入っている。
+
