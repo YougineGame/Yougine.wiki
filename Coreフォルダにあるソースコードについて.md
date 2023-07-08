@@ -28,3 +28,14 @@ Scene.h
 SceneExport_tamesiMain.cpp
 SceneLoader_testMain.cpp
 ```
+
+# フォルダごとの詳細
+
+## BuildScriptフォルダ
+ビルドする時のコマンドをc++側から叩いてる部分。(ビルドする前にシーンファイルのエクスポートしてる)
+
+## Editorフォルダ
+前述した通りエンジンのUI周りを実装している部分。
+
+
+
